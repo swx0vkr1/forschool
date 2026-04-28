@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Technologia Java</title>
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(120deg, #08111f, #18283d, #0b1630);
+    color: white;
+    min-height: 100vh;
+}
+
+.container {
+    width: 1100px;
+    max-width: 94%;
+    margin: 0 auto;
+    padding: 25px 0;
+}
+
+nav {
+    background: rgba(255,255,255,0.08);
+    padding: 18px 22px;
+    border-radius: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #ff7a4d;
+}
+
+.menu {
+    display: flex;
+    gap: 18px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.menu a:hover {
+    color: #ff7a4d;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.card {
+    border-radius: 18px;
+    padding: 28px;
+    background: rgba(255,255,255,0.12);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.25);
+    border: 1px solid rgba(255,255,255,0.12);
+}
+
+.orange {
+    background: linear-gradient(135deg, #f05a3f, #ff8a5b);
+}
+
+.card h2 {
+    margin-bottom: 14px;
+    color: #ffb199;
+}
+
+.orange h2 {
+    color: white;
+}
+
+.card p {
+    line-height: 1.6;
+    color: #e5e7eb;
+}
+
+pre {
+    background: #111827;
+    padding: 15px;
+    border-radius: 10px;
+    overflow-x: auto;
+    margin-top: 12px;
+    color: #e5e7eb;
+}
+
+.buttons {
+    margin-top: 25px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.buttons a {
+    text-decoration: none;
+    background: #f05a3f;
+    padding: 10px 18px;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+}
+
+.buttons a:hover {
+    background: #ff6a4d;
+}
+
+@media (max-width: 850px) {
+    .grid { grid-template-columns: 1fr; }
+    nav { flex-direction: column; gap: 15px; }
+    .menu { flex-wrap: wrap; justify-content: center; }
+    .buttons { justify-content: center; }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<nav>
+    <div class="logo">Java</div>
+    <div class="menu">
+        <a href="java.html">Start</a>
+        <a href="geneza.html">Geneza</a>
+        <a href="technologia.html">Technologia</a>
+        <a href="zastosowania.html">Zastosowania</a>
+        <a href="podsumowanie.html">Podsumowanie</a>
+    </div>
+</nav>
+
+<section class="grid">
+
+    <article class="card">
+        <h2>Paradygmaty</h2>
+        <p>
+            Java jest językiem obiektowym. Kod organizuje się w klasy i obiekty,
+            co pomaga tworzyć większe i bardziej uporządkowane programy.
+        </p>
+    </article>
+
+    <article class="card orange">
+        <h2>Typowanie</h2>
+        <p>Java ma typowanie statyczne. Typ zmiennej trzeba podać przed użyciem.</p>
+        <pre>int liczba = 10;
+String tekst = "Java";</pre>
+    </article>
+
+    <article class="card">
+        <h2>Zarządzanie pamięcią</h2>
+        <p>
+            Java posiada Garbage Collector, który automatycznie usuwa
+            niepotrzebne obiekty z pamięci.
+        </p>
+    </article>
+
+    <article class="card">
+        <h2>JVM</h2>
+        <p>
+            Kod Java jest kompilowany do kodu bajtowego,
+            a potem uruchamiany przez maszynę wirtualną JVM.
+        </p>
+    </article>
+
+    <article class="card">
+        <h2>Obsługa błędów</h2>
+        <p>Błędy można obsługiwać za pomocą bloków try-catch.</p>
+        <pre>try {
+    int wynik = 10 / 0;
+} catch (Exception e) {
+    System.out.println("Wystąpił błąd");
+}</pre>
+    </article>
+
+    <article class="card orange">
+        <h2>Bezpieczeństwo</h2>
+        <p>
+            Java nie daje bezpośredniego dostępu do wskaźników pamięci,
+            dzięki czemu zmniejsza ryzyko wielu błędów.
+        </p>
+    </article>
+
+</section>
+
+<div class="buttons">
+    <a href="geneza.html">Poprzednia</a>
+    <a href="zastosowania.html">Następna</a>
+</div>
+
+</div>
+</body>
+</html>

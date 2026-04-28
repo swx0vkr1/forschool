@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Podsumowanie Java</title>
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(120deg, #08111f, #18283d, #0b1630);
+    color: white;
+    min-height: 100vh;
+}
+
+.container {
+    width: 1100px;
+    max-width: 94%;
+    margin: 0 auto;
+    padding: 25px 0;
+}
+
+nav {
+    background: rgba(255,255,255,0.08);
+    padding: 18px 22px;
+    border-radius: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #ff7a4d;
+}
+
+.menu {
+    display: flex;
+    gap: 18px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.menu a:hover {
+    color: #ff7a4d;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.card {
+    border-radius: 18px;
+    padding: 28px;
+    background: rgba(255,255,255,0.12);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.25);
+    border: 1px solid rgba(255,255,255,0.12);
+}
+
+.orange {
+    background: linear-gradient(135deg, #f05a3f, #ff8a5b);
+}
+
+.card h2 {
+    margin-bottom: 14px;
+    color: #ffb199;
+}
+
+.orange h2 {
+    color: white;
+}
+
+.card p,
+.card li {
+    line-height: 1.6;
+    color: #e5e7eb;
+}
+
+.card ul {
+    padding-left: 20px;
+}
+
+.card a {
+    color: #ffb199;
+    font-weight: bold;
+}
+
+.buttons {
+    margin-top: 25px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.buttons a {
+    text-decoration: none;
+    background: #f05a3f;
+    padding: 10px 18px;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+}
+
+.buttons a:hover {
+    background: #ff6a4d;
+}
+
+@media (max-width: 850px) {
+    .grid { grid-template-columns: 1fr; }
+    nav { flex-direction: column; gap: 15px; }
+    .menu { flex-wrap: wrap; justify-content: center; }
+    .buttons { justify-content: center; }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<nav>
+    <div class="logo">Java</div>
+    <div class="menu">
+        <a href="java.html">Start</a>
+        <a href="geneza.html">Geneza</a>
+        <a href="technologia.html">Technologia</a>
+        <a href="zastosowania.html">Zastosowania</a>
+        <a href="podsumowanie.html">Podsumowanie</a>
+    </div>
+</nav>
+
+<section class="grid">
+
+    <article class="card">
+        <h2>Zalety Java</h2>
+        <ul>
+            <li>działa na wielu systemach,</li>
+            <li>ma dużą społeczność,</li>
+            <li>jest stabilna i bezpieczna,</li>
+            <li>ma dużo bibliotek i frameworków,</li>
+            <li>nadaje się do dużych projektów.</li>
+        </ul>
+    </article>
+
+    <article class="card">
+        <h2>Wady Java</h2>
+        <ul>
+            <li>kod bywa dłuższy niż w prostszych językach,</li>
+            <li>na początku może wydawać się trudna,</li>
+            <li>programy mogą potrzebować więcej pamięci.</li>
+        </ul>
+    </article>
+
+    <article class="card orange">
+        <h2>Podsumowanie</h2>
+        <p>
+            Java to ważny język programowania używany od wielu lat.
+            Nadaje się do aplikacji mobilnych, systemów webowych
+            i dużych projektów firmowych.
+        </p>
+    </article>
+
+    <article class="card">
+        <h2>Źródła i odnośniki</h2>
+        <ul>
+            <li><a href="https://www.oracle.com/java/" target="_blank">Oracle Java</a></li>
+            <li><a href="https://docs.oracle.com/javase/" target="_blank">Dokumentacja Java</a></li>
+            <li><a href="https://dev.java/" target="_blank">dev.java</a></li>
+            <li><a href="https://stackoverflow.com/questions/tagged/java" target="_blank">Stack Overflow - Java</a></li>
+        </ul>
+    </article>
+
+    <article class="card">
+        <h2>Sugestie do dalszej pracy</h2>
+        <ul>
+            <li>napisz program „Hello World”,</li>
+            <li>stwórz prosty kalkulator,</li>
+            <li>poznaj klasy i obiekty,</li>
+            <li>sprawdź podstawy frameworka Spring,</li>
+            <li>porównaj Javę z innymi znanymi technologiami.</li>
+        </ul>
+    </article>
+
+    <article class="card orange">
+        <h2>Koniec opracowania</h2>
+        <p>
+            To opracowanie pokazuje najważniejsze informacje o Javie
+            prostym językiem i może być podstawą do dalszej nauki.
+        </p>
+    </article>
+
+</section>
+
+<div class="buttons">
+    <a href="zastosowania.html">Poprzednia</a>
+    <a href="java.html">Koniec</a>
+</div>
+
+</div>
+</body>
+</html>
